@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# EchoPay
 
-## Getting Started
+### Your money. Your permission. Your independence.
 
-First, run the development server:
+## The problem
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+For millions of people living with visual impairments, everyday financial activities can present unnecessary barriers.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Banking applications, ATMs and point-of-sale terminals frequently depend on visual interaction. When customers cannot independently verify transaction amounts, navigate authentication screens or read receipts, they may need assistance from others, potentially compromising their financial privacy and security.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+These challenges become even more significant for people without smartphones or reliable internet access.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Our solution
 
-## Learn More
+EchoPay is an accessible financial interaction and authorization platform designed to help blind and low-vision people independently initiate, understand, authorize and verify financial transactions.
 
-To learn more about Next.js, take a look at the following resources:
+Starting with Nigeria's digital banking and agent banking ecosystem, the project combines accessible web technology, multilingual voice interaction, ordinary telephone access and a secure transaction authorization engine.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Planned core capabilities
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Accessible money transfers and balance enquiries.
+- Voice-guided financial interactions in English and Hausa.
+- Feature-phone access through interactive voice response.
+- Independent confirmation of cash withdrawal amounts and fees.
+- Protection against unauthorized transaction modifications within integrated payment workflows.
+- Accessible transaction receipts and discrepancy reporting.
+- Extensible payment and communication integrations for international adoption.
 
-## Deploy on Vercel
+## What makes EchoPay different?
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+EchoPay goes beyond voice banking. Its central innovation is independently verifiable transaction authorization across different devices.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For example, when a customer requests a ₦5,000 withdrawal but an agent submits a different amount, the proposed security engine detects the mismatch and prevents authorization within the integrated workflow.
+
+The customer can privately review transaction details through an accessible interface or telephone-based interaction.
+
+## Built locally. Designed globally.
+
+Nigeria is our starting point, but financial accessibility is an international challenge.
+
+EchoPay is designed around configurable languages, currencies, communication channels and payment-provider integrations, allowing future adaptation to different financial ecosystems.
+
+## Technology
+
+The prototype will be built and deployed using AWS Amplify and its official agent skill, with a secure backend, accessible web interfaces and a test financial environment.
+
+## Project status
+
+Echopay is currently in development for the AWS Amplify Your Ideas Hackathon.
+
+The initial prototype will demonstrate secure financial workflows using simulated funds and supported communication test environments. Live banking operations will require authorized financial partners.
+
+Financial independence should never depend on the ability to see a screen.
