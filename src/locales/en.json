@@ -1,0 +1,139 @@
+{
+  "brand": "EchoPay",
+  "tagline": "Your money. Your permission. Your independence.",
+  "demoOnly": "Sandbox demo · No real funds",
+  "nav": {
+    "howItWorks": "How it works",
+    "accessibility": "Accessibility",
+    "evidence": "Evidence",
+    "startDemo": "Start demo"
+  },
+  "home": {
+    "eyebrow": "Accessible transaction authorization",
+    "title": "A calmer way to stay in control of every payment.",
+    "description": "EchoPay helps blind and low-vision people review, authorize, and verify simulated financial transactions through an accessible web experience and a phone-friendly voice flow.",
+    "primaryCta": "Explore the demo",
+    "secondaryCta": "See how it works",
+    "trustTitle": "Built around permission",
+    "trustDescription": "The customer’s exact amount, fee, currency, and agent are reviewed together before a sandbox transaction can commit.",
+    "stepsTitle": "One clear flow, from intent to receipt",
+    "steps": [
+      { "number": "01", "title": "Choose", "description": "Start with a seeded recipient or agent." },
+      { "number": "02", "title": "Review", "description": "Hear and read the exact amount, fee, and total." },
+      { "number": "03", "title": "Authorize", "description": "Approve once. The sandbox ledger handles the rest." }
+    ],
+    "featureTitle": "Designed for real-world independence",
+    "features": [
+      { "title": "Screen-reader ready", "description": "Semantic structure, predictable focus, and clear status announcements." },
+      { "title": "Private by default", "description": "Balances stay hidden until requested. Every demo session is isolated." },
+      { "title": "Voice without the guesswork", "description": "A keypad-friendly simulator mirrors the same review and approval path." }
+    ],
+    "footerNote": "Prototype for accessible financial interaction. Simulated funds only."
+  },
+  "shell": {
+    "backHome": "Back to EchoPay",
+    "simulationLabel": "Simulation only",
+    "notConnected": "This shell is ready for backend wiring in the next stage.",
+    "draftLanguageNote": "Hausa copy is a product draft and needs native-speaker review before release."
+  },
+  "demo": {
+    "eyebrow": "A private practice space",
+    "title": "Start an isolated EchoPay session.",
+    "description": "Choose a role to explore the experience. Everything here is synthetic, reversible, and clearly marked as a demo.",
+    "sessionTitle": "Your sandbox session",
+    "sessionReady": "Ready to begin",
+    "sessionStarted": "Session started · synthetic data only",
+    "start": "Start isolated session",
+    "reset": "Reset session",
+    "resetHint": "Resetting closes this practice session and prepares a new one.",
+    "customerTitle": "Customer view",
+    "customerDescription": "Review balances, create an intent, and approve an exact quote.",
+    "customerCta": "Open customer view",
+    "agentTitle": "Agent view",
+    "agentDescription": "Submit an assigned reference and see how mismatches are handled.",
+    "agentCta": "Open agent view",
+    "guideTitle": "Two-window demo",
+    "guideDescription": "Open the customer and agent views side by side to see the permission boundary in action."
+  },
+  "customer": {
+    "eyebrow": "Customer space",
+    "title": "Good morning, Amina.",
+    "description": "A quiet, accessible view of your simulated money and permissions.",
+    "balanceLabel": "Available sandbox balance",
+    "balanceHidden": "Hidden until requested",
+    "showBalance": "Show balance",
+    "hideBalance": "Hide balance",
+    "balanceStatus": "Your balance is now visible in this demo session.",
+    "sendTitle": "Send money",
+    "sendDescription": "Choose a seeded recipient and review the fee before approval.",
+    "withdrawTitle": "Withdraw cash",
+    "withdrawDescription": "Create an intent that an assigned agent must match exactly.",
+    "historyTitle": "History",
+    "historyDescription": "See authoritative statuses and accessible receipts.",
+    "open": "Open",
+    "recentTitle": "Recent activity",
+    "recentEmpty": "No transactions yet. Your first action will appear here.",
+    "settingsTitle": "Your access preferences",
+    "language": "Language",
+    "languageStatus": "Language preference updated for this browser session.",
+    "english": "English",
+    "hausa": "Hausa",
+    "audio": "Audio prompts",
+    "audioOn": "On",
+    "audioOff": "Off",
+    "audioStatus": "Audio preference updated for this browser session."
+  },
+  "agent": {
+    "eyebrow": "Agent space",
+    "title": "Match the customer’s intent.",
+    "description": "Enter the assigned reference, then submit the amount and fee exactly as agreed.",
+    "identityTitle": "Demo agent",
+    "identityDescription": "This role is scoped to one synthetic EchoPay session.",
+    "referenceLabel": "Assigned reference",
+    "referencePlaceholder": "e.g. EP-4821",
+    "find": "Find reference",
+    "referenceRequired": "Enter the assigned reference before continuing.",
+    "shellNotice": "The transaction lookup will connect to the server in the next implementation stage.",
+    "guardTitle": "What EchoPay protects",
+    "guardItems": [
+      "The customer’s amount cannot be silently changed.",
+      "The agreed fee and currency are bound to the request.",
+      "A mismatch is rejected before any sandbox posting."
+    ]
+  },
+  "voice": {
+    "eyebrow": "Accessible phone simulator",
+    "title": "Practice the same permission flow by keypad.",
+    "description": "This browser simulator represents an enrolled synthetic identity. It is not caller-ID authentication and it never places a real call.",
+    "inbound": "Inbound call",
+    "outbound": "Outbound notice",
+    "transcriptTitle": "Live transcript",
+    "transcript": "Welcome to EchoPay. Choose an option to begin.",
+    "keypadTitle": "Keypad",
+    "keypadHint": "Use the buttons or your keyboard number keys.",
+    "repeat": "Repeat",
+    "cancel": "Cancel",
+    "simulatorStatus": "Voice simulator ready. No call has been placed.",
+    "notice": "Never share your bank PIN or OTP. EchoPay will not ask for either."
+  },
+  "evidence": {
+    "eyebrow": "Trust, shown clearly",
+    "title": "See what is real, simulated, and still to be tested.",
+    "description": "This evidence shell keeps product claims honest while the core flows are built and evaluated.",
+    "verified": "Verified",
+    "inProgress": "In progress",
+    "notRun": "Not run",
+    "foundationTitle": "B0 transaction foundation",
+    "foundationDescription": "Atomic ledger, replay protection, mismatch rejection, rollback, and concurrency checks passed against the local Amplify PostgreSQL stack.",
+    "shellTitle": "B1 accessible shell",
+    "shellDescription": "The routes, design tokens, language files, focus patterns, and simulation boundaries are now in place.",
+    "researchTitle": "User evaluation",
+    "researchDescription": "No user outcome is claimed yet. Research and accessibility sessions will be recorded with sample size and limitations.",
+    "limitationsTitle": "Demo limitations",
+    "limitations": [
+      "No real money, bank account, OTP, PIN, or phone number is used.",
+      "Voice is simulated and caller ID is never treated as authorization.",
+      "Hausa wording is a draft until reviewed by a native speaker."
+    ]
+  }
+}

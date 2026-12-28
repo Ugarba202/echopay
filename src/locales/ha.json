@@ -1,0 +1,139 @@
+{
+  "brand": "EchoPay",
+  "tagline": "Kuɗinka. Izin ka. 'Yancin ka.",
+  "demoOnly": "Gwajin sandbox · Babu kuɗin gaske",
+  "nav": {
+    "howItWorks": "Yadda yake aiki",
+    "accessibility": "Sauƙin amfani",
+    "evidence": "Shaida",
+    "startDemo": "Fara gwaji"
+  },
+  "home": {
+    "eyebrow": "Izinin mu'amalar kuɗi mai sauƙi",
+    "title": "Hanya mai natsuwa don kula da kowane biyan kuɗi.",
+    "description": "EchoPay yana taimaka wa makafi da masu ƙarancin gani su duba, su amince, kuma su tabbatar da gwajin mu'amalar kuɗi ta yanar gizo da murya.",
+    "primaryCta": "Duba gwajin",
+    "secondaryCta": "Duba yadda yake aiki",
+    "trustTitle": "An gina shi kan izini",
+    "trustDescription": "Ana duba ainihin adadi, kuɗin aiki, kuɗi, da wakili tare kafin gwajin mu'amala ya kammala.",
+    "stepsTitle": "Mataki ɗaya bayyananne daga niyya zuwa rasit",
+    "steps": [
+      { "number": "01", "title": "Zaɓa", "description": "Fara da sunan mai karɓa ko wakili." },
+      { "number": "02", "title": "Duba", "description": "Ji kuma karanta adadi, kuɗin aiki, da jimla." },
+      { "number": "03", "title": "Amince", "description": "Amince sau ɗaya. Ledger na gwaji zai ci gaba." }
+    ],
+    "featureTitle": "An tsara shi don 'yancin kai",
+    "features": [
+      { "title": "Ya dace da mai karanta allo", "description": "Tsari mai ma'ana, mayar da hankali mai tsari, da sanarwar matsayi." },
+      { "title": "Sirri tun daga farko", "description": "Ba a nuna ma'auni sai an nema. Kowane gwaji yana da nasa zaman." },
+      { "title": "Murya ba tare da ruɗani ba", "description": "Na'urar lambobi tana bin hanyar duba da amincewa iri ɗaya." }
+    ],
+    "footerNote": "Samfurin mu'amalar kuɗi mai sauƙi. Kuɗin gwaji kawai."
+  },
+  "shell": {
+    "backHome": "Koma EchoPay",
+    "simulationLabel": "Gwaji kawai",
+    "notConnected": "An shirya wannan harsashi don haɗa backend a mataki na gaba.",
+    "draftLanguageNote": "Ana buƙatar mai magana da Hausa na asali ya duba wannan rubutu kafin sakin samfurin."
+  },
+  "demo": {
+    "eyebrow": "Wurin yin atisaye mai zaman kansa",
+    "title": "Fara zaman EchoPay mai zaman kansa.",
+    "description": "Zaɓi matsayi don bincika kwarewar. Komai na ƙirƙira ne kuma alamar gwaji tana bayyane.",
+    "sessionTitle": "Zaman sandbox naka",
+    "sessionReady": "A shirye a fara",
+    "sessionStarted": "An fara zaman · bayanan gwaji kawai",
+    "start": "Fara zaman gwaji",
+    "reset": "Sake farawa",
+    "resetHint": "Sake farawa yana rufe wannan zaman kuma yana shirya sabon sa.",
+    "customerTitle": "Kallon abokin ciniki",
+    "customerDescription": "Duba ma'auni, ƙirƙiri niyya, kuma amince da ainihin quote.",
+    "customerCta": "Buɗe kallon abokin ciniki",
+    "agentTitle": "Kallon wakili",
+    "agentDescription": "Shigar da reference kuma ga yadda ake sarrafa rashin daidaito.",
+    "agentCta": "Buɗe kallon wakili",
+    "guideTitle": "Gwaji a tagogi biyu",
+    "guideDescription": "Buɗe kallon abokin ciniki da wakili a gefe-da-gefe don ganin iyakar izini."
+  },
+  "customer": {
+    "eyebrow": "Wurin abokin ciniki",
+    "title": "Barka da safiya, Amina.",
+    "description": "Kallo mai sauƙi kuma mai isa ga kuɗin gwaji da izinin ka.",
+    "balanceLabel": "Ma'aunin sandbox",
+    "balanceHidden": "A ɓoye sai an nema",
+    "showBalance": "Nuna ma'auni",
+    "hideBalance": "Ɓoye ma'auni",
+    "balanceStatus": "Yanzu ana ganin ma'aunin ka a wannan zaman gwaji.",
+    "sendTitle": "Aika kuɗi",
+    "sendDescription": "Zaɓi mai karɓa kuma duba kuɗin aiki kafin amincewa.",
+    "withdrawTitle": "Cire kuɗi",
+    "withdrawDescription": "Ƙirƙiri niyya da wakili zai daidaita daidai.",
+    "historyTitle": "Tarihi",
+    "historyDescription": "Duba matsayi da rasit mai sauƙin karantawa.",
+    "open": "Buɗe",
+    "recentTitle": "Ayyukan baya-bayan nan",
+    "recentEmpty": "Babu mu'amala tukuna. Aikinka na farko zai bayyana a nan.",
+    "settingsTitle": "Zaɓin sauƙin amfani",
+    "language": "Harshe",
+    "languageStatus": "An sabunta zaɓin harshe na wannan zaman browser.",
+    "english": "Turanci",
+    "hausa": "Hausa",
+    "audio": "Umarnin sauti",
+    "audioOn": "A kunne",
+    "audioOff": "A kashe",
+    "audioStatus": "An sabunta zaɓin sauti na wannan zaman browser."
+  },
+  "agent": {
+    "eyebrow": "Wurin wakili",
+    "title": "Daidaita niyyar abokin ciniki.",
+    "description": "Shigar da reference, sannan aika adadi da kuɗin aiki daidai da yarjejeniya.",
+    "identityTitle": "Wakilin gwaji",
+    "identityDescription": "An keɓe wannan matsayi ga zaman EchoPay guda ɗaya.",
+    "referenceLabel": "Reference da aka ba da",
+    "referencePlaceholder": "misali EP-4821",
+    "find": "Nemo reference",
+    "referenceRequired": "Shigar da reference kafin ci gaba.",
+    "shellNotice": "Za a haɗa binciken mu'amala da server a mataki na gaba.",
+    "guardTitle": "Abin da EchoPay ke karewa",
+    "guardItems": [
+      "Ba za a canza adadin abokin ciniki a ɓoye ba.",
+      "An ɗaure kuɗin aiki da kuɗi ga buƙatar.",
+      "Ana ƙin rashin daidaito kafin a rubuta a sandbox."
+    ]
+  },
+  "voice": {
+    "eyebrow": "Gwajin waya mai sauƙin amfani",
+    "title": "Yi atisaye da izini iri ɗaya ta lambobi.",
+    "description": "Wannan gwajin browser yana wakiltar identity na ƙirƙira. Ba tabbatar caller ID ba ne kuma ba ya yin kira na gaske.",
+    "inbound": "Kira mai shigowa",
+    "outbound": "Sanarwar fita",
+    "transcriptTitle": "Rubutun kai tsaye",
+    "transcript": "Barka da zuwa EchoPay. Zaɓi abu don farawa.",
+    "keypadTitle": "Lambobi",
+    "keypadHint": "Yi amfani da maɓallan ko lambobin keyboard.",
+    "repeat": "Maimaita",
+    "cancel": "Soke",
+    "simulatorStatus": "Gwajin murya a shirye yake. Ba a yi kira ba.",
+    "notice": "Kada ka raba PIN ko OTP. EchoPay ba zai nemi su ba."
+  },
+  "evidence": {
+    "eyebrow": "A nuna amana a sarari",
+    "title": "Ka ga abin da yake na gaske, gwaji, da abin da bai fara ba.",
+    "description": "Wannan harsashi yana kiyaye gaskiyar bayanan samfurin yayin gina da gwada mu'amalolin.",
+    "verified": "An tabbatar",
+    "inProgress": "Ana kan aiki",
+    "notRun": "Ba a gwada ba",
+    "foundationTitle": "Tushen mu'amalar B0",
+    "foundationDescription": "Gwaje-gwajen atomic ledger, replay, rashin daidaito, rollback, da concurrency sun wuce a local Amplify PostgreSQL.",
+    "shellTitle": "Harsashin sauƙin amfani na B1",
+    "shellDescription": "Routes, design tokens, fayilolin harshe, focus, da iyakokin gwaji suna nan.",
+    "researchTitle": "Gwajin masu amfani",
+    "researchDescription": "Ba mu yi ikirarin sakamakon mai amfani ba tukuna. Za a rubuta bincike tare da adadi da iyaka.",
+    "limitationsTitle": "Iyakokin gwaji",
+    "limitations": [
+      "Babu kuɗin gaske, asusun banki, OTP, PIN, ko lambar waya.",
+      "Murya gwaji ce kuma ba a ɗauki caller ID a matsayin izini ba.",
+      "Ana buƙatar duba Hausa da mai magana da harshen asali."
+    ]
+  }
+}
