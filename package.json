@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit --incremental false",
+    "test:b0": "bash scripts/test-b0-postgres.sh",
+    "test:b2:unit": "node --test --experimental-strip-types tests/unit/b2-session-policy.test.ts",
+    "test:b2": "bash scripts/test-b2-postgres.sh"
   },
   "dependencies": {
     "@hookform/resolvers": "^7.0.25",
