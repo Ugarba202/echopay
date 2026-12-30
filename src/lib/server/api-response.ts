@@ -1,7 +1,9 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
+import { DomainError } from "@/lib/domain/money";
 import { AmplifyServerConfigurationError } from "@/lib/server/amplify-client";
 import { assertSameOriginHeaders, DemoSessionError } from "@/lib/server/demo-session";
+import { mapRpcError } from "@/lib/server/rpc-error";
 
 export type ApiRequestId = string;
 
@@ -41,6 +43,22 @@ export function apiError(error: unknown, id = requestId()) {
     return NextResponse.json(
       { error: { code: error.code, message: error.message, retryable: false }, requestId: id },
       { status: error.status, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
+  if (error instanceof DomainError) {
+    return NextResponse.json(
+      { error: { code: error.code, message: error.message, retryable: error.retryable }, requestId: id },
+      { status: error.status, headers: { "Cache-Control": "no-store" } },
+    );
+  }
+
+  const mappedRpc = mapRpcError(error);
+  if (mappedRpc) {
+    const retryable = mappedRpc instanceof DomainError ? mappedRpc.retryable : false;
+    return NextResponse.json(
+      { error: { code: mappedRpc.code, message: mappedRpc.message, retryable }, requestId: id },
+      { status: mappedRpc.status, headers: { "Cache-Control": "no-store" } },
     );
   }
 

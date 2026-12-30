@@ -8,9 +8,12 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit --incremental false",
+    "test": "node --test --experimental-strip-types tests/unit/*.test.ts",
     "test:b0": "bash scripts/test-b0-postgres.sh",
     "test:b2:unit": "node --test --experimental-strip-types tests/unit/b2-session-policy.test.ts",
-    "test:b2": "bash scripts/test-b2-postgres.sh"
+    "test:b2": "bash scripts/test-b2-postgres.sh",
+    "test:b3:unit": "node --test --experimental-strip-types tests/unit/b3-domain.test.ts",
+    "test:b3": "bash scripts/test-b3-postgres.sh"
   },
   "dependencies": {
     "@aws-amplifygen3/backend-client-js": "^1.0.0",
