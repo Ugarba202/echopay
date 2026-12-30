@@ -20,7 +20,7 @@ export default function AgentPage() {
             <div className="identity-meta"><span>ROLE</span><strong>AGENT · SYNTHETIC</strong></div><div className="identity-meta"><span>SCOPE</span><strong>ONE SESSION</strong></div>
           </aside>
           <div className="agent-main-column">
-            <AgentPortal referenceLabel={copy.agent.referenceLabel} referencePlaceholder={copy.agent.referencePlaceholder} find={copy.agent.find} referenceRequired={copy.agent.referenceRequired} shellNotice={copy.agent.shellNotice} />
+            <AgentPortal pairingTitle={copy.agent.pairingTitle} pairingLabel={copy.agent.pairingLabel} pairingPlaceholder={copy.agent.pairingPlaceholder} pair={copy.agent.pair} pairingRequired={copy.agent.pairingRequired} pairingSuccess={copy.agent.pairingSuccess} referenceLabel={copy.agent.referenceLabel} referencePlaceholder={copy.agent.referencePlaceholder} find={copy.agent.find} referenceRequired={copy.agent.referenceRequired} shellNotice={copy.agent.shellNotice} />
             <section className="surface guard-card" aria-labelledby="guard-title">
               <div className="card-heading-row"><SectionHeading eyebrow="Permission boundary" title={copy.agent.guardTitle} /><span className="icon-orb icon-orb-teal"><ShieldCheck aria-hidden="true" size={21} /></span></div>
               <ul className="guard-list">{copy.agent.guardItems.map((item) => <li key={item}><Check aria-hidden="true" size={17} />{item}</li>)}</ul>

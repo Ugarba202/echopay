@@ -28,6 +28,11 @@ export default function DemoPage() {
             startLabel={copy.demo.start}
             resetLabel={copy.demo.reset}
             resetHint={copy.demo.resetHint}
+            pairLabel={copy.demo.pairLabel}
+            pairingTitle={copy.demo.pairingTitle}
+            pairingHint={copy.demo.pairingHint}
+            copyPairing={copy.demo.copyPairing}
+            copiedPairing={copy.demo.copiedPairing}
           />
           <div className="demo-side-column">
             <SectionHeading title={copy.demo.guideTitle} description={copy.demo.guideDescription} />
